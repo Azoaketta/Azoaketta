@@ -1,7 +1,7 @@
-- 👋 Hi, I’m @Azoaketta
-- 👀 I’m interested in getting good at coding
-- 🌱 I’m into  day trading and code engineering
-- 🧠 I’m looking to collaborate on anything thats productive
+- 👋 Hi, I’m Azoak
+- 👀 FULL STACK WEB DEVELOPER
+- 🌱 DAY TRADER AND PROGRAMMER 
+  
 - 📫 How to reach me whatsapp 256782230723
 
 <!---
